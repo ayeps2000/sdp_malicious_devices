@@ -1,0 +1,56 @@
+[
+  {
+    "id": "mem-ddos-west-corridor",
+    "attackTypes": ["DDoS_HTTP", "DDoS_UDP"],
+    "protocols": ["HTTP", "HTTPS", "UDP"],
+    "zones": ["zone-2", "zone-3", "zone-4"],
+    "category": "attack",
+    "severity": "high",
+    "summary": "Historical city-scale flooding pattern where west and central access sites saturated edge queues before fog-level rate shaping contained the surge."
+  },
+  {
+    "id": "mem-botnet-handover-swarm",
+    "attackTypes": ["Roaming_Botnet", "Botnet_Corridor"],
+    "protocols": ["DNS", "HTTPS", "TCP"],
+    "zones": ["zone-1", "zone-3"],
+    "category": "attack",
+    "severity": "high",
+    "summary": "Multi-cell roaming swarm that pivoted during handover spikes and triggered distributed containment at the fog layer."
+  },
+  {
+    "id": "mem-port-scan-recon",
+    "attackTypes": ["Port_Scan", "Distributed_Port_Scan", "Recon_Sweep"],
+    "protocols": ["TCP", "UDP", "SSH"],
+    "zones": ["zone-1", "zone-2", "zone-4"],
+    "category": "attack",
+    "severity": "medium",
+    "summary": "Reconnaissance memory showing rising destination-port entropy, low payload size, and cross-zone scan consolidation."
+  },
+  {
+    "id": "mem-benign-handover-rush",
+    "attackTypes": ["Benign", "Normal", "Normal_Traffic"],
+    "protocols": ["HTTP", "HTTPS", "DNS"],
+    "zones": ["zone-1", "zone-2", "zone-3", "zone-4"],
+    "category": "benign",
+    "severity": "low",
+    "summary": "Rush-hour mobility surge with elevated handovers but stable payload sizes and no coordinated attack indicators."
+  },
+  {
+    "id": "mem-fog-rule-broadcast",
+    "attackTypes": ["DDoS_HTTP", "Roaming_Botnet", "Port_Scan", "Unknown_Attack"],
+    "protocols": ["HTTP", "HTTPS", "DNS", "TCP", "UDP"],
+    "zones": ["zone-1", "zone-2", "zone-3", "zone-4"],
+    "category": "attack",
+    "severity": "medium",
+    "summary": "Operational playbook memory recommending temporary policy rules and local alert broadcast when novelty remains high across adjacent fog nodes."
+  },
+  {
+    "id": "mem-default-unknown-threat",
+    "attackTypes": ["Unknown_Attack", "Zero_Day", "Anomaly"],
+    "protocols": ["HTTP", "HTTPS", "DNS", "TCP", "UDP", "ICMP"],
+    "zones": ["zone-1", "zone-2", "zone-3", "zone-4"],
+    "category": "attack",
+    "severity": "high",
+    "summary": "Fallback zero-day memory card used when the observed behavior is novel, sparse in history, and risky enough to justify deeper containment."
+  }
+]

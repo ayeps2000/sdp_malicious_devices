@@ -1,0 +1,45 @@
+{
+  "defaultProfile": "local_demo",
+  "profiles": {
+    "local_demo": {
+      "description": "Local static demo endpoints that behave like hosted LLM/DRL services.",
+      "hostedMode": true,
+      "logicalFogNodeCount": 8,
+      "demoServer": {
+        "host": "127.0.0.1",
+        "port": 5102
+      },
+      "llm": {
+        "provider": "demo_static",
+        "endpointUrl": "http://127.0.0.1:5102/demo/llm-expert",
+        "timeoutSeconds": 10,
+        "latencyMs": 260
+      },
+      "drl": {
+        "provider": "demo_static",
+        "endpointUrl": "http://127.0.0.1:5102/demo/drl-policy",
+        "timeoutSeconds": 10,
+        "latencyMs": 85,
+        "preferTrainedRuntime": true
+      }
+    },
+    "cloud_hosted": {
+      "description": "Cloud-hosted endpoints such as Hugging Face or other managed APIs.",
+      "hostedMode": true,
+      "logicalFogNodeCount": 8,
+      "llm": {
+        "provider": "huggingface",
+        "endpointUrl": "",
+        "timeoutSeconds": 30,
+        "latencyMs": 0
+      },
+      "drl": {
+        "provider": "huggingface",
+        "endpointUrl": "",
+        "timeoutSeconds": 30,
+        "latencyMs": 0,
+        "preferTrainedRuntime": false
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "dataset_dir": "/tmp/zero_day_drl_smoke",
+  "model_path": "/Users/danielayepah/Desktop/Projects/sdp_malicious_devices/server/server_/models/zero_day_fog_dqn",
+  "scaler_path": "/Users/danielayepah/Desktop/Projects/sdp_malicious_devices/server/server_/models/zero_day_fog_scaler.npz",
+  "feature_count": 70,
+  "dynamic_state_count": 6,
+  "action_names": [
+    "allow_and_monitor",
+    "rate_limit",
+    "mirror_to_deep_inspection",
+    "quarantine_device",
+    "block_flow",
+    "handover_to_cloud_analysis",
+    "broadcast_local_alert",
+    "push_temporary_policy_rule"
+  ],
+  "training_config": {
+    "total_timesteps": 64,
+    "max_steps": 16,
+    "learning_rate": 0.0005,
+    "buffer_size": 256,
+    "learning_starts": 8,
+    "batch_size": 16,
+    "gamma": 0.99,
+    "train_freq": 4,
+    "target_update_interval": 32,
+    "exploration_fraction": 0.35,
+    "exploration_final_eps": 0.05,
+    "seed": 42,
+    "dataset_rows": {
+      "train": 1,
+      "validation": 0,
+      "test": 0
+    }
+  },
+  "metrics": {
+    "train_env": {
+      "avg_step_reward": 0.9,
+      "avg_episode_steps": 16.0,
+      "avg_expert_alignment": 0.0,
+      "collapse_rate": 0.0
+    },
+    "validation_env": {},
+    "validation_static": {},
+    "test_static": {}
+  }
+}
