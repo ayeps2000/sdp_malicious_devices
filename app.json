@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "SDP Malicious Device Simulator",
+    "slug": "sdp-malicious-devices-simulator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
